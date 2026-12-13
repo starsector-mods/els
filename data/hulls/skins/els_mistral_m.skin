@@ -1,4 +1,5 @@
 {
+	"parts/dmod": 1,
 	"baseHullId":"els_mistral",
 	"skinHullId":"els_mistral_m",
 	"hullName":"Mistral (M)",

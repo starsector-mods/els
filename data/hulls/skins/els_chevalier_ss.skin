@@ -1,4 +1,5 @@
 {
+	"parts/dmod": 4,
 	"baseHullId":"els_chevalier",
 	"skinHullId":"els_chevalier_ss",
 	"hullName":"Chevalier-SS",
